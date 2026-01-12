@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>แพนด้า</title>
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hearts-bg"></div>
+<audio id="bgMusic" loop>
+    <source src="PUN BF ft.URBOYTJ_2.mp3" type="audio/mpeg">
+</audio>
+
+<div class="wrapper">
+    <div class="envelope" id="envelope">
+
+        <!-- จดหมายในซอง -->
+        <div class="letter" id="letter">
+            <h2>ถึงแพนด้า 💖</h2>
+            <p>
+                4 เดือนแล้วว แพนด้าดีใจมั้ย แต่เค้าดีใจนะที่มีเธออยู่
+                <br><br>
+                (คลิกเพื่ออ่านเต็มจอ)
+            </p>
+        </div>
+
+        <div class="flap"></div>
+        <div class="envelope-body"></div>
+        <div class="bottom-triangle"></div>
+    </div>
+
+    <p class="hint">คลิกเพื่อเปิด / ปิดจดหมายนะน้องแพน 💌</p>
+</div>
+
+<!-- ===== Overlay เต็มจอ ===== -->
+<div class="overlay" id="overlay">
+    <div class="overlay-card">
+        <button class="close-btn" id="closeBtn">✕</button>
+        <h2>ถึงแพนด้า 💖</h2>
+        <p>
+           4 เดือนแล้วว แพนด้าดีใจมั้ย แต่เค้าดีใจนะที่มีเธออยู่ด้วย 4 เดือนแล้ว
+           เค้าขอโทษนะที่ผ่านมาทำตัวไม่ดี เค้าไม่อยากให้เธอทิ้งแล้ว เค้าจะปรับตัวให้ดีขึ้น
+           เค้าอยากไปเที่ยวกับเธอเยอะๆเลยย อยากมีเธออยู่เล่นเกมด้วยเป็นเพื่อนไปนานๆ
+           ไปดูหนังด้วยกันอีกหลายๆเรื่อง เค้าอยากเจอเธอทุกวันเลยอยากให้มาหาทุกวัน 
+           อยู่กับเธอแล้วเค้าสบายใจมาก ไม่ต้องเครียดอะไรเลย เค้าอยากให้เธอโชคดีที่มีเค้าเป็นแฟน
+           จะใจเย็นกับเธอเยอะๆๆ ไม่ดื้อเหมือนที่เธอบอก อยู่เป็นแฟนเค้านานๆๆๆๆเลยนะ
+            <br><br>
+            บิวรักแพนด้าที่สุดเลยย ❤️
+        </p>
+    </div>
+</div>
+
+<div class="scratch-card">
+    <div class="card-left">
+        <h2>4M แล้วอ้วนแพนนน❤️</h2>
+        <p>
+            ไม่ได้ส่งเพลงให้เธอฟังบ่อยๆแต่ก็อยากให้เพลงนี้กับเธอ 
+            ให้ทายเพลงอะไรร 
+            <br><br>
+    </div>
+
+<div class="card-right" style="position: relative; width: 100%; max-width: 400px; height: 352px;">
+
+    <!-- Canvas overlay -->
+    <canvas id="scratchCanvas" style="position:absolute; top:0; left:0; width:100%; height:100%; cursor:pointer;"></canvas>
+<iframe 
+            src="https://open.spotify.com/embed/track/1a2E5StexJh7RKzvVzlEik?utm_source=generator&theme=0" 
+            style="width:100%; height:100%; border-radius:12px;" 
+            frameborder="0" 
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+            loading="lazy">
+        </iframe>
+    <!-- ลิงก์ไป Spotify -->
+    <a id="spotifyLink" href="https://open.spotify.com/track/1a2E5StexJh7RKzvVzlEik" target="_blank" style="display:block; width:100%; height:100%;">
+        <img src="spotify-cover.jpg" style="width:100%; height:100%; border-radius:12px; object-fit:cover;">
+    </a>
+</div>
+
+
+<!-- ===== Music Player ===== -->
+<div class="music-player">
+    <div class="vinyl" id="vinyl">
+        <div class="cover"></div>
+    </div>
+
+    <div class="song-info">
+        <span class="song-title">BF</span>
+        <span class="song-artist">PUN ft. URBOYTJ</span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
